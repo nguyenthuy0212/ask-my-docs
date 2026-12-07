@@ -224,3 +224,8 @@ __marimo__/
 
 # Secrets
 .env
+
+# Secrets and user data
+.env
+data/*
+!data/.gitkeep
